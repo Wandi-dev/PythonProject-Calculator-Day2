@@ -1,16 +1,19 @@
-#Python calculator
+# Calculator Project
 
-operator = input("Enter an operator (+ - * /): ")
-num1 = float(input("Enter the 1st number: "))
-num2 = float(input("Enter the 2nd number: "))
+A simple calculator I built while learning to code.  
+It runs in the terminal and can do basic math.
 
-if operator == "+":
-    print(round((num1 + num2),2))
-elif operator == "-":
-    print(round((num1 - num2),2))
-elif operator == "*":
-    print(round((num1 * num2),2))
-elif operator == "/":
-    print(round((num1 / num2),2))
-else:
-    print("Invalid operator")
+## What it does
+- Add
+- Subtract 
+- Multiply
+- Divide
+
+## How to run
+1. Make sure you have Python installed
+2. Run the file:
+3. Follow the prompts in the terminal
+
+## What I learned
+This was my first project. I practiced variables, if statements, and user input.
+Built by Wandile as part of my coding journey
