@@ -15,5 +15,5 @@ It runs in the terminal and can do basic math.
 3. Follow the prompts in the terminal
 
 ## What I learned
-This was my first project. I practiced variables, if statements, and user input.
+This was my first project. I practiced variables, if statements, and the print function.
 Built by Wandile as part of my coding journey
